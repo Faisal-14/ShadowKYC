@@ -42,3 +42,36 @@ The system simulates **bank-grade KYC workflows** while remaining lightweight an
 
 ## 🏗️ System Architecture
 
+
+### Core Stack
+
+| Layer | Technology |
+|------|------------|
+| Frontend | React + Vite |
+| Backend | FastAPI |
+| AI Processing | OpenCV + Deep Learning |
+| Storage | File-based (S3/MinIO ready) |
+| Database | JSON / Supabase-ready |
+| Async Ready | Redis-compatible design |
+
+---
+
+## 📁 Project Structure
+
+
+### Core Stack
+
+| Layer | Technology |
+|------|------------|
+| Frontend | React + Vite |
+| Backend | FastAPI |
+| AI Processing | OpenCV + Deep Learning |
+| Storage | File-based (S3/MinIO ready) |
+| Database | JSON / Supabase-ready |
+| Async Ready | Redis-compatible design |
+
+---
+
+## 📁 Project Structure
+
+
