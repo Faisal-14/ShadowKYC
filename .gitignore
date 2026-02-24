@@ -1,0 +1,29 @@
+# Logs
+*.log
+
+# Databases
+*.db
+*.sqlite3
+
+# Media (extra safety for KYC)
+*.mp4
+*.avi
+*.mov
+*.webm
+*.jpg
+*.jpeg
+*.png
+
+# Redis / runtime
+*.rdb
+
+# Coverage / test
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache deeper
+**/__pycache__/
